@@ -1,0 +1,16 @@
+# 비밀 키는 절대 올리지 않기 (Hugging Face 토큰 등)
+.env
+*.key
+
+# 파이썬 / 주피터 임시 파일
+__pycache__/
+.ipynb_checkpoints/
+flagged/
+
+# 가상환경
+.venv/
+venv/
+
+# 맥 / 윈도우 시스템 파일
+.DS_Store
+Thumbs.db
